@@ -212,7 +212,7 @@ hardcode it. (`<gitlab-host>` is exempt: it is derived at runtime.)
 
 - Never merge without BOTH `--merge` and approval evidence. Team rule:
   no self-merge.
-- Never post /code-review findings as MR comments on self-authored MRs.
+- Never post /team-review findings as MR comments on self-authored MRs.
 - Never ask the user to paste or type secrets; if the vault is locked,
   ask them to run `bw unlock` themselves.
 - Cross-repo references in issues, replies, and reports: full raw URLs.

@@ -56,7 +56,7 @@ fallback · **n/a** = the skill has no data source in that harness.
 | ansibleize | full | full | full (references read with file tools) | full |
 | red-hat-quick-diagram | full | full | degrades: no subagent tool — the single-long-lived-subagent loop runs inline on the main thread; image read unverified | full |
 | handoff-issue | full | full | full (gh CLI) | full |
-| code-review-override | full | full | full (composes with the pack's code-review skill in `~/.agents/skills`) | full |
+| team-review-override | full | full | full (composes with the pack's team-review skill in `~/.agents/skills`) | full |
 | triage-override | full | full | full | full |
 | grill-harness | full | full | degrades: expert panel works (persona files are read from disk), question tool Plan-mode-only → numbered-list fallback in Act mode | full |
 

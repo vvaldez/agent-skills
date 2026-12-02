@@ -5,7 +5,7 @@ description: >
   through a three-stage relay of explicitly different agents.
   /spec-to-ready <issue-url> — stage 1 runs /spec-to-mr (implement,
   review, verify, push the MR, ship-and-stop); stage 2 feeds a
-  code-review TRIPLE ULTRA (secops + devops + tui-ux reviewers blind,
+  team-review TRIPLE ULTRA (secops + devops + tui-ux reviewers blind,
   one reviewer explicitly pinned to the locally configured
   `<review-model>`,
   plus a review-critic wave) to a DIFFERENT agent, fixing all surviving

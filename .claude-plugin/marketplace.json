@@ -33,7 +33,7 @@
     },
     {
       "name": "skill-extras",
-      "description": "Upstream skill compositions: adversarial grilling harness (/grill-harness), triage disclaimer suppression (/triage-override), code-review disclaimer suppression (/code-review-override).",
+      "description": "Upstream skill compositions: adversarial grilling harness (/grill-harness), triage disclaimer suppression (/triage-override), team-review disclaimer suppression (/team-review-override).",
       "source": "./plugins/skill-extras",
       "category": "productivity"
     },
