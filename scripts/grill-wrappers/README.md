@@ -9,7 +9,7 @@ skills are same-named customizations of pack skills:
 | Skill | Upstream | What we add |
 |-------|----------|-------------|
 | `grill-me` | pack `grilling` | composes `/grill-harness` (adversarial expert panel from `~/.claude/agents/`, decision tables, `docs/grill-decisions/` record) |
-| `grill-with-docs` | pack `grill-with-docs` | same, plus `/domain-modeling` for CONTEXT.md/ADR/glossary |
+| `grill-with-docs` | pack `grill-with-docs` | same, plus `/domain-modeling` for GLOSSARY.md/ADR/glossary |
 
 Every pack update reverts them to upstream versions, and the `/grill-harness`
 enhancements silently stop firing — the upstream skills never mention the

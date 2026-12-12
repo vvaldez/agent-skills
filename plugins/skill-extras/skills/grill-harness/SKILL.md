@@ -2,7 +2,7 @@
 name: grill-harness
 description: >
   Adversarial grilling harness that extends upstream /grilling with an expert panel,
-  structured decision output, and enhanced CONTEXT.md format. Scans ~/.claude/agents/
+  structured decision output, and enhanced GLOSSARY.md format. Scans ~/.claude/agents/
   and ~/.config/opencode/agent/ for available expert personas and assembles a challenge
   panel. Composes with /grilling, /grill-with-docs, /grill-me, and /wayfinder sessions
   that invoke grilling.
@@ -149,9 +149,12 @@ The decisions directory is a local working artifact, not committed to git.
   present (where applicable), and report any `.gitignore` you created or
   modified in the session summary.
 
-## Enhanced CONTEXT.md Format
+## Enhanced GLOSSARY.md Format
 
-When used alongside `/domain-modeling` or `/grill-with-docs`, extend the base CONTEXT.md
+If the repo already has a `CONTEXT.md` glossary (the old name), offer to rename it.
+Never create a second glossary beside it.
+
+When used alongside `/domain-modeling` or `/grill-with-docs`, extend the base GLOSSARY.md
 format with these additional sections:
 
 **Relationships** — Express relationships between domain terms with cardinality:
@@ -188,4 +191,4 @@ This harness composes with upstream skills — it extends, never replaces:
 | `/grill-me` | Auto-chains — harness activates alongside, adds panel + decisions |
 | `/grilling` | Auto-chains — harness activates alongside, adds panel + decisions |
 | `/wayfinder` → `/grilling` | Panel + decisions apply when wayfinder invokes grilling |
-| Any grilling + `/domain-modeling` | Panel challenges domain terms; enhanced CONTEXT.md format used |
+| Any grilling + `/domain-modeling` | Panel challenges domain terms; enhanced GLOSSARY.md format used |
