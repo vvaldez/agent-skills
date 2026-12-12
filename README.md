@@ -32,7 +32,7 @@ Developer workflow and automation skills for AI coding agents. Built for daily u
 
 | Skill | Description |
 |-------|-------------|
-| `/grill-harness` | Adversarial grilling harness — assembles expert panel from `~/.claude/agents/`, adds structured decision tables, enhanced CONTEXT.md format. Extends upstream `/grilling`. |
+| `/grill-harness` | Adversarial grilling harness — assembles expert panel from `~/.claude/agents/`, adds structured decision tables, enhanced GLOSSARY.md format. Extends upstream `/grilling`. |
 | `/triage-override` | Policy override for upstream `/triage` — suppresses the AI-generated disclaimer prepended to issue comments. Activates alongside `/triage` automatically. |
 | `/team-review-override` | Policy override for upstream `/team-review` — suppresses AI-generated disclaimers from MR comments and review output. Activates alongside `/team-review` automatically. |
 
