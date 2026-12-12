@@ -74,7 +74,8 @@ Different experts may challenge the same decision from different angles — that
 
 In addition to the base `/grilling` behavior:
 
-- **One question at a time.** Never dump multiple questions.
+- **One question at a time.** Never dump multiple questions. This overrides upstream
+  `/grilling`, which asks a whole round at once.
 - **Prefer the harness's structured question tool with selectable options** —
   `AskUserQuestion` in Claude Code, `question` in OpenCode. Put the
   recommended choice first with a "(Recommended)" suffix. Use the
